@@ -1,14 +1,14 @@
 {
   "0": {
     "status": "unavailable",
-    "failures": 1,
+    "failures": 0,
     "warned": false,
-    "checked_at": 1797903704.989474
+    "checked_at": 1797926189.2672482
   },
   "1": {
     "status": "unavailable",
     "failures": 0,
     "warned": false,
-    "checked_at": 1797903707.0881772
+    "checked_at": 1797926191.3502963
   }
 }
