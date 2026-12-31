@@ -3,12 +3,12 @@
     "status": "unavailable",
     "failures": 0,
     "warned": false,
-    "checked_at": 1798717426.5628896
+    "checked_at": 1798743674.6033554
   },
   "1": {
     "status": "unavailable",
-    "failures": 0,
+    "failures": 1,
     "warned": false,
-    "checked_at": 1798717430.2173278
+    "checked_at": 1798743700.5827656
   }
 }
